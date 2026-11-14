@@ -1,0 +1,65 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+
+# Pretrained and Custom Models
+models/*.pt
+models/*.onnx
+models/*.engine
+models/*.tflite
+models/*.safetensors
+models/*.bin
+*.pt
+*.onnx
+
+# Data & Output Files
+data/snapshots/*
+!data/snapshots/.gitkeep
+data/test_videos/*
+!data/test_videos/.gitkeep
+data/test_images/*
+!data/test_images/.gitkeep
+runs/
+output/
+outputs/
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.csv
+
+# Databases & Local State
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment & IDE
+.env
+.env.local
+.vscode/
+.idea/
+*.log
+
+# Local footage, datasets, generated reports, and downloaded model weights
+data/
+outputs/
+models/
+.streamlit/
+runs/
+output/
+
+# Editor and local state
+*.bak
+*.phase*_backup
+*.pre_*_backup
+*.previous_saved.py
+scratch_*
